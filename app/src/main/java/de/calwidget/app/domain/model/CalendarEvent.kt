@@ -16,11 +16,5 @@ data class CalendarEvent(
     val endMillis: Long,
     val isAllDay: Boolean,
     val location: String?,
-    val mergedSources: List<EventSource> = listOf(
-        EventSource(
-            calendarId = calendarId,
-            calendarName = calendarName,
-            colorArgb = calendarColorArgb
-        )
-    )
+    val mergedSources: List<EventSource> = emptyList()
 )
