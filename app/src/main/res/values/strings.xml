@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Familien-Kalenderwidget</string>
+    <string name="widget_name">Familien-Agenda</string>
+    <string name="widget_description">Zeigt kommende Termine aus ausgewählten Google-Kalendern inklusive Familie und Ehefrau.</string>
+    <string name="widget_loading">Termine werden geladen…</string>
+    <string name="widget_header_title">Termine</string>
+    <string name="widget_action_add">Neuer Termin</string>
+    <string name="widget_action_refresh">Aktualisieren</string>
+    <string name="widget_action_settings">Kalender auswählen</string>
+    <string name="widget_permission_needed">Bitte erteile die Kalender-Berechtigung in der App.</string>
+    <string name="widget_open_app">App öffnen</string>
+    <string name="widget_no_calendars_selected">Kein Kalender ausgewählt. Tippe hier zur Auswahl.</string>
+    <string name="widget_empty_events">Keine Termine in den nächsten %1$d Tagen.</string>
+    <string name="widget_no_calendars_available">Keine synchronisierten Kalender gefunden.</string>
+    <string name="widget_all_day">Ganztägig</string>
+</resources>
